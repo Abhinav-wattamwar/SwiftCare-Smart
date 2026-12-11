@@ -4,7 +4,7 @@
 
 SwiftCare is a healthcare cost-comparison prototype for medicines and diagnostic tests. Patients can compare brand and generic prices, browse test benchmarks, estimate a basket, save price alerts, and complete a simulated cashless checkout with a printable invoice.
 
-**Live prototype:** https://peppy-stardust-960494.netlify.app
+**Live prototype:** https://stellar-syrniki-dc2679.netlify.app
 
 ## What SwiftCare includes
 
